@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123d2a">
+<meta name="description" content="MS Catering — explore catering menus and calculate an instant estimate for your event.">
+<title>MS Catering | Event Catering & Menu Estimate</title>
+<style>
+:root{--green:#123d2a;--green2:#1c573b;--gold:#f5b400;--cream:#fbf6e9;--ink:#203328;--muted:#66746a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffdf7;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+header{background:var(--green);color:#fff;padding:12px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #0002}
+.brand img{display:block;width:185px;max-height:66px;object-fit:contain;object-position:left center;border-radius:5px}
+nav{display:flex;gap:24px}nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:700}nav a:hover{color:#f3cd7c}
+.hero{background:linear-gradient(110deg,#0d3022f2,#174b33e8),radial-gradient(circle at 85% 20%,#c99b42 0,transparent 28%);color:#fff;padding:86px 6% 92px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #d7b76a66;border-radius:50%;right:-100px;top:-140px;box-shadow:0 0 0 25px #d7b76a12,0 0 0 55px #d7b76a0d}
+.eyebrow{color:#f0cb78;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}.hero h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,76px);line-height:1.04;max-width:700px;margin:14px 0}.hero p{max-width:560px;color:#e7eee8;font-size:17px}.cta{display:inline-block;background:var(--gold);color:#1a2d20;padding:14px 22px;border-radius:4px;text-decoration:none;font-weight:800;margin-top:18px}
+section{padding:70px 6%}.section-head{text-align:center;margin:0 auto 36px;max-width:700px}.section-head .eyebrow{color:#9a742d}.section-head h2{font:bold clamp(30px,4vw,44px) Georgia,serif;color:var(--green);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.menu-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1250px;margin:auto}.menu-card{background:var(--cream);border:1px solid #e7dcc2;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;min-height:310px;box-shadow:0 8px 25px #1b3d2510}.menu-no{color:#9b762f;font-size:11px;font-weight:800;letter-spacing:2px}.menu-card h3{font:bold 23px Georgia,serif;color:var(--green);margin:9px 0}.menu-card .price{font-size:29px;font-weight:900;color:#936d26;margin-top:auto}.menu-card .price small{font-size:12px;color:var(--muted);font-weight:500}.included{font-size:12px;color:var(--green2);font-weight:800;margin:8px 0 0}.menu-card ul{padding-left:18px;color:#536157;font-size:14px;margin:8px 0 18px}.menu-card li{margin:4px 0}
+.calculator{background:var(--green);color:#fff}.calculator .section-head h2{color:#fff}.calculator .section-head p{color:#d4e0d7}.calc-wrap{max-width:900px;margin:auto;background:#fffdf7;color:var(--ink);border-radius:16px;padding:30px;box-shadow:0 20px 50px #061b1280}.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field label{display:block;font-size:13px;font-weight:800;margin-bottom:8px;color:#435349}.field select,.field input{width:100%;padding:14px;border:1px solid #d8dfd6;border-radius:7px;background:#fff;font-size:16px;color:var(--ink)}.estimate{margin-top:24px;background:#f5eedc;border:1px solid #e4d4ad;border-radius:12px;padding:22px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.estimate span{display:block;color:#68756b;font-size:13px}.estimate strong{font-size:clamp(28px,5vw,42px);color:var(--green)}.estimate .rate{font-size:14px;color:#536157}.note{font-size:12px;color:#6e786f;margin:14px 0 0}.whatsapp-cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:18px;padding:14px 22px;border-radius:7px;background:#168b52;color:white;text-decoration:none;font-weight:800;box-shadow:0 5px 14px #168b5230}.whatsapp-cta:hover{background:#107343}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:auto}.feature{padding:24px;text-align:center;border:1px solid #e8dfcd;border-radius:10px;background:#fff}.feature b{display:block;color:var(--green);font: bold 21px Georgia,serif;margin-bottom:6px}.feature p{margin:0;color:var(--muted);font-size:14px}
+footer{background:#0b291d;color:#dce7df;padding:36px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}footer img{width:155px;max-height:60px;object-fit:contain;border-radius:4px}footer p{margin:5px 0;color:#bdcfc2;font-size:13px}
+@media(max-width:900px){.menu-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){header{padding:10px 5%;flex-wrap:wrap}.brand img{width:140px;max-height:52px}nav{gap:14px}nav a{font-size:12px}.hero{padding:65px 6%}.menu-grid,.features,.fields{grid-template-columns:1fr}.calc-wrap{padding:20px}.estimate{align-items:flex-start;flex-direction:column}section{padding:55px 5%}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#" aria-label="MS Catering home"><img src="assets/ms-catering-logo.png" alt="MS Catering logo"></a>
+  <nav><a href="#menus">Our Menus</a><a href="#estimate">Estimate</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">Good food · Memorable occasions</div>
+  <h1>Every celebration deserves a delicious feast.</h1>
+  <p>Make your special occasions memorable with satisfying menus prepared for your guests. Explore our catering options and calculate your food estimate instantly.</p>
+  <a class="cta" href="#estimate">Calculate Your Estimate</a>
+</section>
+<section id="menus">
+  <div class="section-head"><div class="eyebrow">Our catering selection</div><h2>Choose Your Menu</h2><p>Four menu options from MS Catering. Catering services are included in all menu prices.</p></div>
+  <div class="menu-grid">
+    <article class="menu-card"><div class="menu-no">MENU 01</div><h3>Mutton Biryani</h3><ul><li>Mutton Biryani</li><li>Chicken 65</li><li>Raitha &amp; Dalcha</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹350 <small>/ person</small></div><p class="included">Catering services included</p></article>
+    <article class="menu-card"><div class="menu-no">MENU 02</div><h3>Pulao</h3><ul><li>Pulao</li><li>Chicken Gravy &amp; Chicken 65</li><li>Raitha &amp; Dalcha</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹250 <small>/ person</small></div><p class="included">Catering services included</p></article>
+    <article class="menu-card"><div class="menu-no">MENU 03</div><h3>Non-Veg Meals</h3><ul><li>White Rice</li><li>Mutton Gravy &amp; Chicken Gravy</li><li>Prawn Fry &amp; Fish Fry</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹450 <small>/ person</small></div><p class="included">Catering services included</p></article>
+    <article class="menu-card"><div class="menu-no">MENU 04</div><h3>Chicken Biryani</h3><ul><li>Chicken Biryani</li><li>Chicken 65</li><li>Raitha &amp; Dalcha</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹250 <small>/ person</small></div><p class="included">Catering services included</p></article>
+  </div>
+</section>
+<section class="calculator" id="estimate">
+  <div class="section-head"><div class="eyebrow">Plan your event</div><h2>Instant Catering Estimate</h2><p>Select a menu and enter your guest count to see an instant estimate.</p></div>
+  <div class="calc-wrap">
+    <div class="fields">
+      <div class="field"><label for="menu">Select your menu</label><select id="menu"><option value="350">Menu 1 — Mutton Biryani (₹350/person)</option><option value="250">Menu 2 — Pulao (₹250/person)</option><option value="450">Menu 3 — Non-Veg Meals (₹450/person)</option><option value="250">Menu 4 — Chicken Biryani (₹250/person)</option></select></div>
+      <div class="field"><label for="guests">Number of guests</label><input id="guests" type="number" min="1" step="1" value="500" inputmode="numeric"></div>
+    </div>
+    <div class="estimate" aria-live="polite"><div><span>Estimated total</span><strong id="total">₹1,75,000</strong><div class="rate" id="breakdown">500 guests × ₹350 per person</div></div><div><span>Per person</span><strong id="perperson">₹350</strong></div></div>
+    <a class="whatsapp-cta" href="https://wa.me/qr/3NGADDGBTO25D1" target="_blank" rel="noopener noreferrer">Discuss with MS <span aria-hidden="true">↗</span></a>
+    <p class="note">All menu prices include catering services. This is an indicative estimate based on the selected menu and guest count. Please discuss your event details and final quotation with MS Catering.</p>
+  </div>
+</section>
+<section>
+  <div class="section-head"><div class="eyebrow">MS Catering</div><h2>Made for Your Special Day</h2><p>From family gatherings to large celebrations, choose a menu that suits your occasion and guest list.</p></div>
+  <div class="features"><div class="feature"><b>Menu Choices</b><p>Four menu options to suit different occasions and preferences.</p></div><div class="feature"><b>Easy Planning</b><p>Estimate your catering budget instantly by changing the guest count.</p></div><div class="feature"><b>Celebration Ready</b><p>Plan food for weddings, receptions and family functions.</p></div></div>
+</section>
+</main>
+<footer id="contact"><img src="assets/ms-catering-logo.png" alt="MS Catering logo"><div><strong>Enquiries &amp; Bookings</strong><p>Discuss your event estimate with MS Catering on WhatsApp.</p><p>© <span id="year"></span> MS Catering. All rights reserved.</p></div></footer>
+<script>
+const menu=document.getElementById('menu'), guests=document.getElementById('guests');
+const total=document.getElementById('total'), perperson=document.getElementById('perperson'), breakdown=document.getElementById('breakdown');
+const money=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+function updateEstimate(){const rate=Number(menu.value)||0;const count=Math.max(0,Math.floor(Number(guests.value)||0));total.textContent=money(rate*count);perperson.textContent=money(rate);breakdown.textContent=count.toLocaleString('en-IN')+' guests × '+money(rate)+' per person';}
+menu.addEventListener('change',updateEstimate);guests.addEventListener('input',updateEstimate);
+document.getElementById('year').textContent=new Date().getFullYear();updateEstimate();
+</script>
+</body></html>
