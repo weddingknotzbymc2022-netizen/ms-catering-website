@@ -12,42 +12,71 @@
 header{background:var(--green);color:#fff;padding:12px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #0002}
 .brand img{display:block;width:185px;max-height:66px;object-fit:contain;object-position:left center;border-radius:5px}
 nav{display:flex;gap:24px}nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:700}nav a:hover{color:#f3cd7c}
-.hero{background:linear-gradient(110deg,#0d3022f2,#174b33e8),radial-gradient(circle at 85% 20%,#c99b42 0,transparent 28%);color:#fff;padding:70px 6%;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #d7b76a66;border-radius:50%;right:-100px;top:-140px;box-shadow:0 0 0 25px #d7b76a12,0 0 0 55px #d7b76a0d}.hero-inner{max-width:1250px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px;position:relative;z-index:1}.hero-copy{max-width:700px}.hero-photo{justify-self:end;width:min(100%,410px);height:480px;overflow:hidden;border:3px solid #d7b76a;border-radius:190px 190px 18px 18px;box-shadow:0 20px 55px #0005;background:#23352d}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block}
+.hero{background:linear-gradient(110deg,#0d3022f2,#174b33e8),radial-gradient(circle at 85% 20%,#c99b42 0,transparent 28%);color:#fff;padding:70px 6%;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #d7b76a66;border-radius:50%;right:-100px;top:-140px;box-shadow:0 0 0 25px #d7b76a12,0 0 0 55px #d7b76a0d}.hero-inner{max-width:1250px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px;position:relative;z-index:1}.hero-copy{max-width:700px}.hero-photo{margin:0;position:relative;justify-self:end;width:min(100%,410px);height:480px;overflow:hidden;border:3px solid #d7b76a;border-radius:190px 190px 18px 18px;box-shadow:0 20px 55px #0005;background:#23352d}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block}.hero-photo figcaption{position:absolute;inset:auto 0 0;padding:60px 20px 20px;text-align:center;background:linear-gradient(transparent,#0b291df2)}.hero-photo figcaption strong{display:block;font:bold 24px Georgia,serif;color:#fff}.hero-photo figcaption span{color:#f0cb78;font-size:13px;letter-spacing:2px;text-transform:uppercase}
 .eyebrow{color:#f0cb78;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}.hero h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,76px);line-height:1.04;max-width:700px;margin:14px 0}.hero p{max-width:560px;color:#e7eee8;font-size:17px}.cta{display:inline-block;background:var(--gold);color:#1a2d20;padding:14px 22px;border-radius:4px;text-decoration:none;font-weight:800;margin-top:18px}
 section{padding:70px 6%}.section-head{text-align:center;margin:0 auto 36px;max-width:700px}.section-head .eyebrow{color:#9a742d}.section-head h2{font:bold clamp(30px,4vw,44px) Georgia,serif;color:var(--green);margin:8px 0}.section-head p{color:var(--muted);margin:0}
-.menu-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1250px;margin:auto}.menu-card{background:var(--cream);border:1px solid #e7dcc2;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;min-height:310px;box-shadow:0 8px 25px #1b3d2510}.menu-no{color:#9b762f;font-size:11px;font-weight:800;letter-spacing:2px}.menu-card h3{font:bold 23px Georgia,serif;color:var(--green);margin:9px 0}.menu-card .price{font-size:29px;font-weight:900;color:#936d26;margin-top:auto}.menu-card .price small{font-size:12px;color:var(--muted);font-weight:500}.included{font-size:12px;color:var(--green2);font-weight:800;margin:8px 0 0}.menu-card ul{padding-left:18px;color:#536157;font-size:14px;margin:8px 0 18px}.menu-card li{margin:4px 0}
+.menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1250px;margin:auto}.menu-card{background:var(--cream);border:1px solid #e7dcc2;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;min-height:310px;box-shadow:0 8px 25px #1b3d2510}.menu-no{color:#9b762f;font-size:11px;font-weight:800;letter-spacing:2px}.menu-card h3{font:bold 23px Georgia,serif;color:var(--green);margin:9px 0}.menu-card .price{font-size:29px;font-weight:900;color:#936d26;margin-top:auto}.menu-card .price small{font-size:12px;color:var(--muted);font-weight:500}.included{font-size:12px;color:var(--green2);font-weight:800;margin:8px 0 0}.menu-card ul{padding-left:18px;color:#536157;font-size:14px;margin:8px 0 18px}.menu-card li{margin:4px 0}
+.menu-card{overflow:hidden}.menu-card>img{display:block;width:calc(100% + 40px);max-width:none;margin:-24px -20px 20px;aspect-ratio:3/2;object-fit:cover}.veg-tag{background:#1c7a43;color:#fff;border-radius:20px;padding:3px 9px;margin-left:6px;letter-spacing:.5px}.menu-card .price.ask{font-size:21px}.card-cta{align-self:flex-start;background:var(--green);color:#fff;padding:11px 18px;border-radius:5px;text-decoration:none;font-weight:800;font-size:14px;margin-bottom:18px}
+section[id]{scroll-margin-top:85px}.custom{background:var(--cream)}.builder{max-width:1250px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}.veg-switch{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:#1c7a43;cursor:pointer;margin-bottom:18px}.builder input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:#1c7a43;flex:none}.dish-group{border:0;padding:0;margin:0 0 24px;min-width:0}.dish-group legend{font:bold 21px Georgia,serif;color:var(--green);padding:0;margin-bottom:10px}.dishes{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}.dish{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e0d5ba;border-radius:8px;padding:11px 12px;font-size:15px;cursor:pointer}.dish:has(:checked){border-color:#1c7a43;background:#eef6ee}.dish-photos[hidden],.dish[hidden],.dish-group[hidden]{display:none}.summary{background:#fff;border:1px solid #e0d5ba;border-radius:12px;padding:24px;position:sticky;top:105px}.dish-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px}.dish-photos figure{margin:0}.dish-photos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px}.dish-photos figcaption{font-size:14px;font-weight:800;color:var(--green);margin-top:7px}.summary h3{font:bold 24px Georgia,serif;color:var(--green);margin:0 0 14px}.summary label{display:block;font-size:13px;font-weight:800;color:#435349;margin-bottom:6px}.summary input,.summary textarea{width:100%;padding:12px;border:1px solid #d8dfd6;border-radius:7px;font:16px/1.5 Arial,Helvetica,sans-serif;color:var(--ink);margin-bottom:14px;resize:vertical;background:#fff}.summary .whatsapp-cta{width:100%;margin-top:0}
 .calculator{background:var(--green);color:#fff}.calculator .section-head h2{color:#fff}.calculator .section-head p{color:#d4e0d7}.calc-wrap{max-width:900px;margin:auto;background:#fffdf7;color:var(--ink);border-radius:16px;padding:30px;box-shadow:0 20px 50px #061b1280}.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field label{display:block;font-size:13px;font-weight:800;margin-bottom:8px;color:#435349}.field select,.field input{width:100%;padding:14px;border:1px solid #d8dfd6;border-radius:7px;background:#fff;font-size:16px;color:var(--ink)}.estimate{margin-top:24px;background:#f5eedc;border:1px solid #e4d4ad;border-radius:12px;padding:22px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.estimate span{display:block;color:#68756b;font-size:13px}.estimate strong{font-size:clamp(28px,5vw,42px);color:var(--green)}.estimate .rate{font-size:14px;color:#536157}.note{font-size:12px;color:#6e786f;margin:14px 0 0}.whatsapp-cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:18px;padding:14px 22px;border-radius:7px;background:#168b52;color:white;text-decoration:none;font-weight:800;box-shadow:0 5px 14px #168b5230}.whatsapp-cta:hover{background:#107343}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:auto}.feature{padding:24px;text-align:center;border:1px solid #e8dfcd;border-radius:10px;background:#fff}.feature b{display:block;color:var(--green);font: bold 21px Georgia,serif;margin-bottom:6px}.feature p{margin:0;color:var(--muted);font-size:14px}
-footer{background:#0b291d;color:#dce7df;padding:36px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}footer img{width:155px;max-height:60px;object-fit:contain;border-radius:4px}footer p{margin:5px 0;color:#bdcfc2;font-size:13px}
-@media(max-width:900px){.menu-grid{grid-template-columns:repeat(2,1fr)}.hero-inner{gap:28px}.hero-photo{height:400px}}@media(max-width:600px){.hero-inner{grid-template-columns:1fr;gap:30px}.hero-photo{justify-self:center;width:min(78%,330px);height:390px;grid-row:1}.hero-copy{text-align:center}.hero{padding:52px 6%}header{padding:10px 5%;flex-wrap:wrap}.brand img{width:140px;max-height:52px}nav{gap:14px}nav a{font-size:12px}.hero{padding:65px 6%}.menu-grid,.features,.fields{grid-template-columns:1fr}.calc-wrap{padding:20px}.estimate{align-items:flex-start;flex-direction:column}section{padding:55px 5%}}
+footer{background:#0b291d;color:#dce7df;padding:36px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}footer img{width:155px;max-height:60px;object-fit:contain;border-radius:4px}footer p{margin:5px 0;color:#bdcfc2;font-size:13px}footer .credits{font-size:11px}footer .credits a{color:inherit}
+@media(max-width:900px){.builder{grid-template-columns:1fr}.summary{position:static}.menu-grid{grid-template-columns:repeat(2,1fr)}.hero-inner{gap:28px}.hero-photo{height:400px}}@media(max-width:600px){.hero-inner{grid-template-columns:1fr;gap:30px}.hero-photo{justify-self:center;width:min(78%,330px);height:390px}.hero-copy{text-align:center}.hero{padding:52px 6%}header{padding:10px 5%;flex-wrap:wrap}.brand img{width:140px;max-height:52px}nav{gap:14px}nav a{font-size:12px}.hero{padding:65px 6%}.menu-grid,.features,.fields{grid-template-columns:1fr}.calc-wrap{padding:20px}.dishes{grid-template-columns:1fr 1fr}.dish{font-size:14px;padding:10px}.estimate{align-items:flex-start;flex-direction:column}section{padding:55px 5%}}
 </style>
 </head>
 <body>
 <header>
   <a class="brand" href="#" aria-label="MS Catering home"><img src="assets/ms-catering-logo.png" alt="MS Catering logo"></a>
-  <nav><a href="#menus">Our Menus</a><a href="#estimate">Estimate</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#menus">Our Menus</a><a href="#custom">Customise</a><a href="#estimate">Estimate</a><a href="#contact">Contact</a></nav>
 </header>
 <main>
 <section class="hero">
+  <div class="hero-inner">
+  <div class="hero-copy">
   <div class="eyebrow">Good food · Memorable occasions</div>
   <h1>Every celebration deserves a delicious feast.</h1>
   <p>Make your special occasions memorable with satisfying menus prepared for your guests. Explore our catering options and calculate your food estimate instantly.</p>
   <a class="cta" href="#estimate">Calculate Your Estimate</a>
+  </div>
+  <figure class="hero-photo">
+    <img src="assets/ms-catering-portrait.jpg" alt="Founder of MS Catering in a black suit and sunglasses" width="1064" height="1280">
+    <figcaption><strong>Founder</strong><span>MS Catering</span></figcaption>
+  </figure>
+  </div>
 </section>
 <section id="menus">
-  <div class="section-head"><div class="eyebrow">Our catering selection</div><h2>Choose Your Menu</h2><p>Four menu options from MS Catering. Catering services are included in all menu prices.</p></div>
+  <div class="section-head"><div class="eyebrow">Our catering selection</div><h2>Choose Your Menu</h2><p>Six menu options from MS Catering, including pure veg and a menu you build yourself. Catering services are included in all menu prices.</p></div>
   <div class="menu-grid">
-    <article class="menu-card"><div class="menu-no">MENU 01</div><h3>Mutton Biryani</h3><ul><li>Mutton Biryani</li><li>Chicken 65</li><li>Raitha &amp; Dalcha</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹350 <small>/ person</small></div><p class="included">Catering services included</p></article>
-    <article class="menu-card"><div class="menu-no">MENU 02</div><h3>Pulao</h3><ul><li>Pulao</li><li>Chicken Gravy &amp; Chicken 65</li><li>Raitha &amp; Dalcha</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹250 <small>/ person</small></div><p class="included">Catering services included</p></article>
-    <article class="menu-card"><div class="menu-no">MENU 03</div><h3>Non-Veg Meals</h3><ul><li>White Rice</li><li>Mutton Gravy &amp; Chicken Gravy</li><li>Prawn Fry &amp; Fish Fry</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹450 <small>/ person</small></div><p class="included">Catering services included</p></article>
-    <article class="menu-card"><div class="menu-no">MENU 04</div><h3>Chicken Biryani</h3><ul><li>Chicken Biryani</li><li>Chicken 65</li><li>Raitha &amp; Dalcha</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹250 <small>/ person</small></div><p class="included">Catering services included</p></article>
+    <article class="menu-card"><img src="assets/mutton-biryani.jpg" alt="Mutton biryani with mint, cashews and raitha" loading="lazy"><div class="menu-no">MENU 01</div><h3>Mutton Biryani</h3><ul><li>Mutton Biryani</li><li>Chicken 65</li><li>Raitha &amp; Dalcha</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹350 <small>/ person</small></div><p class="included">Catering services included</p></article>
+    <article class="menu-card"><img src="assets/pulao.jpg" alt="Plate of pulao with bay leaf and cashews" loading="lazy"><div class="menu-no">MENU 02</div><h3>Pulao</h3><ul><li>Pulao</li><li>Chicken Gravy &amp; Chicken 65</li><li>Raitha &amp; Dalcha</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹250 <small>/ person</small></div><p class="included">Catering services included</p></article>
+    <article class="menu-card"><img src="assets/non-veg-meals.jpg" alt="Fish in spicy gravy with white rice" loading="lazy"><div class="menu-no">MENU 03</div><h3>Non-Veg Meals</h3><ul><li>White Rice</li><li>Mutton Gravy &amp; Chicken Gravy</li><li>Prawn Fry &amp; Fish Fry</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹450 <small>/ person</small></div><p class="included">Catering services included</p></article>
+    <article class="menu-card"><img src="assets/chicken-biryani.jpg" alt="Chicken biryani topped with roasted chicken" loading="lazy"><div class="menu-no">MENU 04</div><h3>Chicken Biryani</h3><ul><li>Chicken Biryani</li><li>Chicken 65</li><li>Raitha &amp; Dalcha</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price">₹250 <small>/ person</small></div><p class="included">Catering services included</p></article>
+    <article class="menu-card"><img src="assets/veg-meals.jpg" alt="South Indian vegetarian meal served on a banana leaf" loading="lazy"><div class="menu-no">MENU 05 <span class="veg-tag">Pure Veg</span></div><h3>Veg Meals</h3><ul><li>White Rice, Sambar &amp; Rasam</li><li>Poriyal &amp; Kootu</li><li>Gobi 65 &amp; Appalam</li><li>Sweet, Pulipu &amp; Sweet Cup</li><li>Paper Roll, Water Bottle &amp; Leaf</li></ul><div class="price ask">Price on request</div><p class="included">Catering services included</p></article>
+    <article class="menu-card"><img src="assets/egg.jpg" alt="Boiled eggs in spiced masala with fresh mint" loading="lazy"><div class="menu-no">MENU 06</div><h3>Your Own Menu</h3><ul><li>Pick your own rice or biryani</li><li>Add egg, chicken, mutton or seafood</li><li>Choose veg dishes and sides</li><li>Veg-only option available</li></ul><a class="card-cta" href="#custom">Build Your Menu</a><div class="price ask">Price on request</div><p class="included">Catering services included</p></article>
+  </div>
+</section>
+<section class="custom" id="custom">
+  <div class="section-head"><div class="eyebrow">Made your way</div><h2>Build Your Own Menu</h2><p>Tick the dishes you want and send us the list on WhatsApp for a price.</p></div>
+  <div class="builder">
+    <div>
+      <div class="dish-photos" id="dishPhotos"><figure><img src="assets/fried-chicken.jpg" alt="Plate of crispy fried chicken" loading="lazy"><figcaption>Fried Chicken</figcaption></figure><figure><img src="assets/tandoori-chicken.jpg" alt="Tandoori chicken legs with lime and coriander" loading="lazy"><figcaption>Tandoori Chicken</figcaption></figure></div>
+      <label class="veg-switch"><input type="checkbox" id="vegOnly"> Show veg dishes only</label>
+      <div id="dishGroups"></div>
+    </div>
+    <aside class="summary">
+      <h3>Your Menu</h3>
+      <label for="customGuests">Number of guests</label><input id="customGuests" type="number" min="1" step="1" value="100" inputmode="numeric">
+      <label for="customText">Your selection</label><textarea id="customText" rows="9" readonly></textarea>
+      <a class="whatsapp-cta" id="customSend" href="https://wa.me/qr/3NGADDGBTO25D1" target="_blank" rel="noopener noreferrer">Copy &amp; Open WhatsApp</a>
+      <p class="note" id="customStatus" role="status">We copy your list for you. Just paste it into the WhatsApp chat.</p>
+    </aside>
   </div>
 </section>
 <section class="calculator" id="estimate">
   <div class="section-head"><div class="eyebrow">Plan your event</div><h2>Instant Catering Estimate</h2><p>Select a menu and enter your guest count to see an instant estimate.</p></div>
   <div class="calc-wrap">
     <div class="fields">
-      <div class="field"><label for="menu">Select your menu</label><select id="menu"><option value="350">Menu 1 — Mutton Biryani (₹350/person)</option><option value="250">Menu 2 — Pulao (₹250/person)</option><option value="450">Menu 3 — Non-Veg Meals (₹450/person)</option><option value="250">Menu 4 — Chicken Biryani (₹250/person)</option></select></div>
+      <div class="field"><label for="menu">Select your menu</label><select id="menu"><option value="350">Menu 1 — Mutton Biryani (₹350/person)</option><option value="250">Menu 2 — Pulao (₹250/person)</option><option value="450">Menu 3 — Non-Veg Meals (₹450/person)</option><option value="250">Menu 4 — Chicken Biryani (₹250/person)</option><option value="0">Menu 5 — Veg Meals (price on request)</option><option value="0">Menu 6 — Your Own Menu (price on request)</option></select></div>
       <div class="field"><label for="guests">Number of guests</label><input id="guests" type="number" min="1" step="1" value="500" inputmode="numeric"></div>
     </div>
     <div class="estimate" aria-live="polite"><div><span>Estimated total</span><strong id="total">₹1,75,000</strong><div class="rate" id="breakdown">500 guests × ₹350 per person</div></div><div><span>Per person</span><strong id="perperson">₹350</strong></div></div>
@@ -57,16 +86,57 @@ footer{background:#0b291d;color:#dce7df;padding:36px 6%;display:flex;justify-con
 </section>
 <section>
   <div class="section-head"><div class="eyebrow">MS Catering</div><h2>Made for Your Special Day</h2><p>From family gatherings to large celebrations, choose a menu that suits your occasion and guest list.</p></div>
-  <div class="features"><div class="feature"><b>Menu Choices</b><p>Four menu options to suit different occasions and preferences.</p></div><div class="feature"><b>Easy Planning</b><p>Estimate your catering budget instantly by changing the guest count.</p></div><div class="feature"><b>Celebration Ready</b><p>Plan food for weddings, receptions and family functions.</p></div></div>
+  <div class="features"><div class="feature"><b>Menu Choices</b><p>Six menu options, including veg and custom menus, to suit different occasions and preferences.</p></div><div class="feature"><b>Easy Planning</b><p>Estimate your catering budget instantly by changing the guest count.</p></div><div class="feature"><b>Celebration Ready</b><p>Plan food for weddings, receptions and family functions.</p></div></div>
 </section>
 </main>
-<footer id="contact"><img src="assets/ms-catering-logo.png" alt="MS Catering logo"><div><strong>Enquiries &amp; Bookings</strong><p>Discuss your event estimate with MS Catering on WhatsApp.</p><p>© <span id="year"></span> MS Catering. All rights reserved.</p></div></footer>
+<footer id="contact"><img src="assets/ms-catering-logo.png" alt="MS Catering logo"><div><strong>Enquiries &amp; Bookings</strong><p>Discuss your event estimate with MS Catering on WhatsApp.</p><p>© <span id="year"></span> MS Catering. All rights reserved.</p><p class="credits">Photos: <a href="https://commons.wikimedia.org/wiki/File:Ghee_Rice_Plain_Pulav.JPG">Pulao</a> by Nundhaa (cropped) and <a href="https://commons.wikimedia.org/wiki/File:Fish_and_rice.jpg">Fish and rice</a> by Nirzardp, both <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p></div></footer>
 <script>
 const menu=document.getElementById('menu'), guests=document.getElementById('guests');
 const total=document.getElementById('total'), perperson=document.getElementById('perperson'), breakdown=document.getElementById('breakdown');
 const money=n=>'₹'+Math.round(n).toLocaleString('en-IN');
-function updateEstimate(){const rate=Number(menu.value)||0;const count=Math.max(0,Math.floor(Number(guests.value)||0));total.textContent=money(rate*count);perperson.textContent=money(rate);breakdown.textContent=count.toLocaleString('en-IN')+' guests × '+money(rate)+' per person';}
+function updateEstimate(){const rate=Number(menu.value)||0;const count=Math.max(0,Math.floor(Number(guests.value)||0));const guestText=count.toLocaleString('en-IN')+' guests';
+if(!rate){total.textContent='Price on request';perperson.textContent='On request';breakdown.textContent=guestText+'. Message us for a price.';return;}
+total.textContent=money(rate*count);perperson.textContent=money(rate);breakdown.textContent=guestText+' × '+money(rate)+' per person';}
 menu.addEventListener('change',updateEstimate);guests.addEventListener('input',updateEstimate);
 document.getElementById('year').textContent=new Date().getFullYear();updateEstimate();
+
+// Build Your Own Menu: edit the dishes here. Names under "nonVeg" are hidden by the veg-only switch.
+const dishes=[
+  {title:'Rice & Biryani',veg:['Veg Biryani','Pulao','White Rice'],nonVeg:['Mutton Biryani','Chicken Biryani','Egg Biryani']},
+  {title:'Egg, Meat & Seafood',veg:[],nonVeg:['Boiled Egg','Egg Gravy','Chicken 65','Fried Chicken','Tandoori Chicken','Chicken Gravy','Mutton Gravy','Fish Fry','Prawn Fry']},
+  {title:'Veg Dishes',veg:['Sambar','Rasam','Poriyal','Kootu','Gobi 65','Paneer Gravy','Dalcha','Raitha','Appalam'],nonVeg:[]},
+  {title:'Sweets & Extras',veg:['Sweet','Pulipu','Sweet Cup','Water Bottle','Paper Roll','Leaf'],nonVeg:[]}
+];
+const groups=document.getElementById('dishGroups'), vegOnly=document.getElementById('vegOnly'), customGuests=document.getElementById('customGuests');
+const customText=document.getElementById('customText'), customSend=document.getElementById('customSend'), customStatus=document.getElementById('customStatus');
+dishes.forEach(group=>{
+  const set=document.createElement('fieldset');set.className='dish-group';
+  const legend=document.createElement('legend');legend.textContent=group.title;
+  const list=document.createElement('div');list.className='dishes';
+  [...group.nonVeg.map(name=>[name,false]),...group.veg.map(name=>[name,true])].forEach(([name,veg])=>{
+    const label=document.createElement('label');label.className='dish';label.dataset.veg=veg;
+    const box=document.createElement('input');box.type='checkbox';box.value=name;
+    label.append(box,name);list.append(label);
+  });
+  set.append(legend,list);groups.append(set);
+});
+function updateCustom(){
+  document.getElementById('dishPhotos').hidden=vegOnly.checked;
+  groups.querySelectorAll('.dish').forEach(dish=>{dish.hidden=vegOnly.checked&&dish.dataset.veg==='false';if(dish.hidden)dish.firstChild.checked=false;});
+  groups.querySelectorAll('.dish-group').forEach(set=>{set.hidden=!set.querySelector('.dish:not([hidden])');});
+  const picked=[...groups.querySelectorAll('input:checked')].map(box=>'- '+box.value);
+  const count=Math.max(0,Math.floor(Number(customGuests.value)||0));
+  customText.value=picked.length?'Hello MS Catering, please send me a price for this menu.\nGuests: '+count+(vegOnly.checked?'\nVeg only':'')+'\n'+picked.join('\n'):'';
+  customStatus.textContent='We copy your list for you. Just paste it into the WhatsApp chat.';
+  customText.placeholder='Tick some dishes to start your menu.';
+}
+groups.addEventListener('change',updateCustom);vegOnly.addEventListener('change',updateCustom);customGuests.addEventListener('input',updateCustom);
+customSend.addEventListener('click',event=>{
+  if(!customText.value){event.preventDefault();customStatus.textContent='Please tick at least one dish first.';return;}
+  customText.select();
+  const copied=document.execCommand('copy');
+  customStatus.textContent=copied?'Your menu is copied. Paste it into the WhatsApp chat.':'Please copy the list above and paste it into the WhatsApp chat.';
+});
+updateCustom();
 </script>
 </body></html>
